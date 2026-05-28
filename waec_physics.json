@@ -1,0 +1,165 @@
+{
+  "subject": "Physics",
+  "hasPracticals": true,
+  "objective": [
+    {
+      "id": 1,
+      "topic": "Mechanics",
+      "subtopic": "Newton's Laws",
+      "question": "A body of mass 5 kg is acted upon by a force of 20 N. What is the acceleration of the body?",
+      "options": { "A": "2 m/s²", "B": "4 m/s²", "C": "10 m/s²", "D": "25 m/s²" },
+      "correctAnswer": "B",
+      "year": 2023,
+      "difficulty": "easy",
+      "explanation": "F = ma → a = F/m = 20/5 = 4 m/s²"
+    },
+    {
+      "id": 2,
+      "topic": "Mechanics",
+      "subtopic": "Motion",
+      "question": "An object is thrown vertically upward with a velocity of 40 m/s. What is the maximum height reached? (g = 10 m/s²)",
+      "options": { "A": "40 m", "B": "80 m", "C": "160 m", "D": "200 m" },
+      "correctAnswer": "B",
+      "year": 2023,
+      "difficulty": "medium",
+      "explanation": "v² = u² - 2gh → 0 = 1600 - 20h → h = 80 m"
+    },
+    {
+      "id": 3,
+      "topic": "Waves",
+      "subtopic": "Sound Waves",
+      "question": "The frequency of a wave is 500 Hz and its speed is 340 m/s. What is the wavelength?",
+      "options": { "A": "0.34 m", "B": "0.68 m", "C": "1.47 m", "D": "170 m" },
+      "correctAnswer": "B",
+      "year": 2022,
+      "difficulty": "easy",
+      "explanation": "λ = v/f = 340/500 = 0.68 m"
+    },
+    {
+      "id": 4,
+      "topic": "Electricity",
+      "subtopic": "Ohm's Law",
+      "question": "A 12 V battery is connected to a resistor of 4 Ω. What is the current flowing through the circuit?",
+      "options": { "A": "0.33 A", "B": "1.5 A", "C": "3 A", "D": "48 A" },
+      "correctAnswer": "C",
+      "year": 2022,
+      "difficulty": "easy",
+      "explanation": "I = V/R = 12/4 = 3 A"
+    },
+    {
+      "id": 5,
+      "topic": "Optics",
+      "subtopic": "Refraction",
+      "question": "The refractive index of glass is 1.5. What is the critical angle for total internal reflection?",
+      "options": { "A": "28.0°", "B": "38.1°", "C": "41.8°", "D": "48.6°" },
+      "correctAnswer": "C",
+      "year": 2023,
+      "difficulty": "hard",
+      "explanation": "sin(C) = 1/n = 1/1.5 = 0.667 → C ≈ 41.8°"
+    },
+    {
+      "id": 6,
+      "topic": "Thermodynamics",
+      "subtopic": "Heat Transfer",
+      "question": "Which mode of heat transfer does not require a material medium?",
+      "options": { "A": "Conduction", "B": "Convection", "C": "Radiation", "D": "All of the above" },
+      "correctAnswer": "C",
+      "year": 2021,
+      "difficulty": "easy",
+      "explanation": "Radiation can travel through a vacuum; conduction and convection need a medium."
+    },
+    {
+      "id": 7,
+      "topic": "Mechanics",
+      "subtopic": "Energy",
+      "question": "A 2 kg object is lifted to a height of 5 m. What is its potential energy? (g = 10 m/s²)",
+      "options": { "A": "10 J", "B": "25 J", "C": "100 J", "D": "200 J" },
+      "correctAnswer": "C",
+      "year": 2021,
+      "difficulty": "easy",
+      "explanation": "PE = mgh = 2 × 10 × 5 = 100 J"
+    },
+    {
+      "id": 8,
+      "topic": "Electricity",
+      "subtopic": "Power",
+      "question": "An electric heater operates at 240 V and draws a current of 5 A. What is its power rating?",
+      "options": { "A": "48 W", "B": "245 W", "C": "1200 W", "D": "2400 W" },
+      "correctAnswer": "C",
+      "year": 2022,
+      "difficulty": "easy",
+      "explanation": "P = VI = 240 × 5 = 1200 W"
+    },
+    {
+      "id": 9,
+      "topic": "Atomic Physics",
+      "subtopic": "Radioactivity",
+      "question": "Which type of radiation is deflected by a magnetic field?",
+      "options": { "A": "Gamma only", "B": "Alpha and Beta only", "C": "Alpha, Beta, and Gamma", "D": "Beta only" },
+      "correctAnswer": "B",
+      "year": 2023,
+      "difficulty": "medium",
+      "explanation": "Alpha (α) and Beta (β) are charged particles deflected by magnetic fields. Gamma (γ) has no charge."
+    },
+    {
+      "id": 10,
+      "topic": "Waves",
+      "subtopic": "Light",
+      "question": "Which colour of light has the highest frequency in the visible spectrum?",
+      "options": { "A": "Red", "B": "Green", "C": "Yellow", "D": "Violet" },
+      "correctAnswer": "D",
+      "year": 2021,
+      "difficulty": "easy",
+      "explanation": "Violet light has the shortest wavelength and therefore the highest frequency in the visible spectrum."
+    }
+  ],
+  "essay": [
+    {
+      "id": 101,
+      "topic": "Mechanics",
+      "subtopic": "Newton's Laws",
+      "question": "State Newton's three laws of motion and give one practical application of each.",
+      "modelAnswer": "1st Law (Inertia): A body remains at rest or in uniform motion unless acted upon by an external force. Application: Seatbelts in cars protect passengers when a car suddenly stops.\n\n2nd Law (F=ma): The rate of change of momentum of a body is directly proportional to the applied force and acts in its direction. Application: Rocket propulsion — more thrust produces greater acceleration.\n\n3rd Law (Action-Reaction): For every action, there is an equal and opposite reaction. Application: A gun recoils when a bullet is fired.",
+      "year": 2023,
+      "type": "essay"
+    },
+    {
+      "id": 102,
+      "topic": "Electricity",
+      "subtopic": "Ohm's Law",
+      "question": "Derive Ohm's Law and explain the factors affecting the resistance of a conductor.",
+      "modelAnswer": "Ohm's Law states V = IR, where V is voltage (V), I is current (A), and R is resistance (Ω).\n\nFactors affecting resistance:\n1. Length (L): R ∝ L — longer conductors have more resistance.\n2. Cross-sectional area (A): R ∝ 1/A — thicker conductors have less resistance.\n3. Resistivity (ρ): R = ρL/A — a material property.\n4. Temperature: For most metals, resistance increases with temperature.",
+      "year": 2022,
+      "type": "essay"
+    },
+    {
+      "id": 103,
+      "topic": "Waves",
+      "subtopic": "Sound Waves",
+      "question": "Distinguish between transverse and longitudinal waves, giving two examples of each.",
+      "modelAnswer": "Transverse waves: The particles vibrate perpendicular to the direction of wave propagation.\nExamples: Light waves, water waves.\n\nLongitudinal waves: The particles vibrate parallel to the direction of wave propagation.\nExamples: Sound waves, seismic P-waves.",
+      "year": 2021,
+      "type": "essay"
+    }
+  ],
+  "practical": [
+    {
+      "id": 201,
+      "topic": "Mechanics",
+      "subtopic": "Motion",
+      "question": "Describe an experiment to verify Newton's Second Law of Motion using a trolley, ticker-timer, and masses.",
+      "modelAnswer": "Apparatus: Trolley, ticker-timer, ticker-tape, ramp, hanging masses, pulley.\n\nProcedure:\n1. Attach a string to the trolley, pass it over a pulley at the edge of the bench, and hang masses from the other end.\n2. Attach ticker-tape to the trolley and run it through the ticker-timer.\n3. Release the trolley and allow it to accelerate.\n4. Analyse the tape to calculate acceleration (a) from spacing between dots.\n5. Vary the hanging mass (force F) and repeat.\n\nResult: Plot F against a. A straight line through the origin confirms F ∝ a, verifying F = ma.",
+      "year": 2022,
+      "type": "practical"
+    },
+    {
+      "id": 202,
+      "topic": "Optics",
+      "subtopic": "Refraction",
+      "question": "Describe an experiment to determine the refractive index of a glass block using a ray of light.",
+      "modelAnswer": "Apparatus: Glass block, white paper, pins, ruler, protractor.\n\nProcedure:\n1. Place the glass block on white paper and trace its outline.\n2. Draw a normal at the point of incidence on the flat face.\n3. Place two pins on the incident side and mark their positions.\n4. View from the other side and align two more pins with the images of the first two.\n5. Remove the block, draw the refracted ray inside the glass, and measure angles i and r.\n\nCalculation: n = sin(i)/sin(r)\nRepeat for different angles and take an average.",
+      "year": 2023,
+      "type": "practical"
+    }
+  ]
+}

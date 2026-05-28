@@ -1,0 +1,156 @@
+{
+  "subject": "English",
+  "hasPracticals": false,
+  "objective": [
+    {
+      "id": 1,
+      "topic": "Grammar",
+      "subtopic": "Parts of Speech",
+      "question": "Identify the part of speech of the underlined word: 'She sings beautifully.'",
+      "options": { "A": "Adjective", "B": "Noun", "C": "Adverb", "D": "Verb" },
+      "correctAnswer": "C",
+      "year": 2023,
+      "difficulty": "easy",
+      "explanation": "'Beautifully' modifies the verb 'sings', making it an adverb."
+    },
+    {
+      "id": 2,
+      "topic": "Vocabulary",
+      "subtopic": "Synonyms",
+      "question": "Choose the word closest in meaning to 'BENEVOLENT':",
+      "options": { "A": "Cruel", "B": "Charitable", "C": "Stingy", "D": "Hostile" },
+      "correctAnswer": "B",
+      "year": 2022,
+      "difficulty": "easy",
+      "explanation": "'Benevolent' means well-meaning and kind — closest to 'Charitable'."
+    },
+    {
+      "id": 3,
+      "topic": "Comprehension",
+      "subtopic": "Inferencing",
+      "question": "The phrase 'a bone of contention' means:",
+      "options": { "A": "A source of agreement", "B": "A dog's meal", "C": "A subject of dispute", "D": "A broken promise" },
+      "correctAnswer": "C",
+      "year": 2023,
+      "difficulty": "medium",
+      "explanation": "'A bone of contention' is an idiom meaning a matter that causes disagreement."
+    },
+    {
+      "id": 4,
+      "topic": "Grammar",
+      "subtopic": "Tenses",
+      "question": "Choose the grammatically correct sentence:",
+      "options": {
+        "A": "She don't know the answer.",
+        "B": "She doesn't knows the answer.",
+        "C": "She doesn't know the answer.",
+        "D": "She do not knows the answer."
+      },
+      "correctAnswer": "C",
+      "year": 2021,
+      "difficulty": "easy",
+      "explanation": "With third-person singular subjects, use 'doesn't' (not 'don't' or 'doesn't knows')."
+    },
+    {
+      "id": 5,
+      "topic": "Vocabulary",
+      "subtopic": "Antonyms",
+      "question": "What is the antonym of 'VERBOSE'?",
+      "options": { "A": "Wordy", "B": "Eloquent", "C": "Concise", "D": "Loquacious" },
+      "correctAnswer": "C",
+      "year": 2022,
+      "difficulty": "medium",
+      "explanation": "'Verbose' means using too many words. Its antonym is 'Concise' (brief and clear)."
+    },
+    {
+      "id": 6,
+      "topic": "Grammar",
+      "subtopic": "Punctuation",
+      "question": "Which sentence is punctuated correctly?",
+      "options": {
+        "A": "Its a beautiful day.",
+        "B": "It's a beautiful day.",
+        "C": "Its' a beautiful day.",
+        "D": "It is' a beautiful day."
+      },
+      "correctAnswer": "B",
+      "year": 2021,
+      "difficulty": "easy",
+      "explanation": "It's (with apostrophe) is the contraction of 'it is'. 'Its' (no apostrophe) is possessive."
+    },
+    {
+      "id": 7,
+      "topic": "Vocabulary",
+      "subtopic": "Word Formation",
+      "question": "The noun form of 'DECIDE' is:",
+      "options": { "A": "Decisive", "B": "Decidedly", "C": "Decision", "D": "Deciding" },
+      "correctAnswer": "C",
+      "year": 2023,
+      "difficulty": "easy",
+      "explanation": "The noun form of 'decide' is 'decision'."
+    },
+    {
+      "id": 8,
+      "topic": "Grammar",
+      "subtopic": "Reported Speech",
+      "question": "Change to reported speech: He said, 'I am happy.'",
+      "options": {
+        "A": "He said that he is happy.",
+        "B": "He said that he was happy.",
+        "C": "He said that I was happy.",
+        "D": "He said that I am happy."
+      },
+      "correctAnswer": "B",
+      "year": 2022,
+      "difficulty": "medium",
+      "explanation": "In reported speech, the pronoun changes from 'I' to 'he', and 'am' shifts to 'was' (backshift of tense)."
+    },
+    {
+      "id": 9,
+      "topic": "Comprehension",
+      "subtopic": "Figures of Speech",
+      "question": "Identify the figure of speech in: 'The moon was a ghostly galleon tossed upon cloudy seas.'",
+      "options": { "A": "Simile", "B": "Personification", "C": "Metaphor", "D": "Hyperbole" },
+      "correctAnswer": "C",
+      "year": 2021,
+      "difficulty": "medium",
+      "explanation": "The moon is directly described as 'a ghostly galleon' without using 'like' or 'as' — this is a metaphor."
+    },
+    {
+      "id": 10,
+      "topic": "Vocabulary",
+      "subtopic": "Idioms",
+      "question": "'To burn the midnight oil' means:",
+      "options": {
+        "A": "To set things on fire",
+        "B": "To work or study late into the night",
+        "C": "To waste resources",
+        "D": "To cook at night"
+      },
+      "correctAnswer": "B",
+      "year": 2023,
+      "difficulty": "easy",
+      "explanation": "This idiom means to stay up late working or studying."
+    }
+  ],
+  "essay": [
+    {
+      "id": 101,
+      "topic": "Writing",
+      "subtopic": "Formal Letter",
+      "question": "Write a formal letter to the Principal of your school requesting permission to organise an inter-house sports competition.",
+      "modelAnswer": "Your Address\nDate\n\nThe Principal,\n[School Name],\n[School Address].\n\nDear Sir/Madam,\n\nREQUEST FOR PERMISSION TO ORGANISE INTER-HOUSE SPORTS COMPETITION\n\nI write on behalf of the Student Athletic Association to respectfully request your approval to organise an inter-house sports competition scheduled for [date].\n\nThis event is aimed at fostering team spirit, physical fitness, and healthy rivalry among students. We propose a one-day event featuring track and field events, football, and basketball.\n\nWe assure you of our utmost commitment to maintaining order and safety throughout the event. Your kind approval would be greatly appreciated.\n\nYours faithfully,\n[Name]\n[Position]",
+      "year": 2023,
+      "type": "essay"
+    },
+    {
+      "id": 102,
+      "topic": "Writing",
+      "subtopic": "Narrative Essay",
+      "question": "Write a story that ends with the words: '...and that was the day I learnt the true meaning of courage.'",
+      "modelAnswer": "[Model Answer — Narrative opens with a conflict or challenge. Rising action builds tension. A turning point where the protagonist demonstrates bravery despite fear. Reflection on the lesson learnt. Ends: '...and that was the day I learnt the true meaning of courage.' — Assess on: plot structure, vocabulary, grammar, descriptive language, and conclusion.]",
+      "year": 2022,
+      "type": "essay"
+    }
+  ]
+}

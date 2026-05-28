@@ -1,0 +1,60 @@
+{
+  "studentId": "12345",
+  "performanceEngine": {
+    "subjects": {
+      "Physics": 80,
+      "English": 90,
+      "Chemistry": 85,
+      "Mathematics": 80
+    },
+    "topics": {
+      "Mechanics": 100,
+      "Motion": 100,
+      "Energy": 100,
+      "Electricity": 100,
+      "Heat": 100,
+      "Grammar": 100,
+      "Vocabulary": 100,
+      "Comprehension": 100,
+      "Parts of Speech": 100,
+      "Atomic Structure": 100,
+      "Periodic Table": 100,
+      "Chemical Reactions": 100,
+      "States of Matter": 100,
+      "Acids and Bases": 100,
+      "Algebra": 100,
+      "Arithmetic": 100,
+      "Geometry": 100,
+      "Indices": 100,
+      "Statistics": 100
+    }
+  },
+  "behaviorEngine": {
+    "averageTimePerQuestion": 11,
+    "fastestQuestion": 8,
+    "slowestQuestion": 20,
+    "consistency": "medium"
+  },
+  "confidenceEngine": {
+    "highConfidence": 12,
+    "mediumConfidence": 6,
+    "lowConfidence": 2
+  },
+  "difficultyEngine": {
+    "easy": 15,
+    "medium": 5,
+    "hard": 0
+  },
+  "readinessEngine": {
+    "overallReadiness": "75%",
+    "weakSubjects": ["Mathematics"],
+    "strongSubjects": ["English", "Chemistry"]
+  },
+  "interventionEngine": {
+    "recommendations": [
+      "Revise Mathematics - Indices",
+      "Practice more Physics - Mechanics questions",
+      "Revise Chemistry - Acids and Bases"
+    ]
+  }
+}

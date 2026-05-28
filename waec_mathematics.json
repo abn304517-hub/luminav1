@@ -1,0 +1,136 @@
+{
+  "subject": "Mathematics",
+  "hasPracticals": false,
+  "objective": [
+    {
+      "id": 1,
+      "topic": "Algebra",
+      "subtopic": "Quadratic Equations",
+      "question": "Solve: x² - 5x + 6 = 0",
+      "options": { "A": "x = 2 or x = 3", "B": "x = -2 or x = -3", "C": "x = 1 or x = 6", "D": "x = 2 or x = -3" },
+      "correctAnswer": "A",
+      "year": 2023,
+      "difficulty": "easy",
+      "explanation": "Factorise: (x-2)(x-3) = 0 → x = 2 or x = 3"
+    },
+    {
+      "id": 2,
+      "topic": "Geometry",
+      "subtopic": "Circles",
+      "question": "Find the area of a circle with radius 7 cm. (Take π = 22/7)",
+      "options": { "A": "44 cm²", "B": "88 cm²", "C": "154 cm²", "D": "196 cm²" },
+      "correctAnswer": "C",
+      "year": 2022,
+      "difficulty": "easy",
+      "explanation": "A = πr² = (22/7) × 7 × 7 = 154 cm²"
+    },
+    {
+      "id": 3,
+      "topic": "Trigonometry",
+      "subtopic": "SOHCAHTOA",
+      "question": "In a right-angled triangle, if sin θ = 3/5, find cos θ.",
+      "options": { "A": "3/4", "B": "4/5", "C": "4/3", "D": "5/3" },
+      "correctAnswer": "B",
+      "year": 2023,
+      "difficulty": "medium",
+      "explanation": "Using Pythagoras: if sin θ = 3/5, the sides are 3, 4, 5 → cos θ = 4/5"
+    },
+    {
+      "id": 4,
+      "topic": "Algebra",
+      "subtopic": "Logarithms",
+      "question": "Evaluate: log₁₀(1000)",
+      "options": { "A": "2", "B": "3", "C": "4", "D": "10" },
+      "correctAnswer": "B",
+      "year": 2021,
+      "difficulty": "easy",
+      "explanation": "log₁₀(1000) = log₁₀(10³) = 3"
+    },
+    {
+      "id": 5,
+      "topic": "Statistics",
+      "subtopic": "Mean",
+      "question": "Find the mean of: 4, 7, 10, 13, 16",
+      "options": { "A": "8", "B": "9", "C": "10", "D": "11" },
+      "correctAnswer": "C",
+      "year": 2022,
+      "difficulty": "easy",
+      "explanation": "Mean = (4+7+10+13+16)/5 = 50/5 = 10"
+    },
+    {
+      "id": 6,
+      "topic": "Number Theory",
+      "subtopic": "Indices",
+      "question": "Simplify: 2³ × 2⁴",
+      "options": { "A": "2⁷", "B": "2¹²", "C": "4⁷", "D": "8⁷" },
+      "correctAnswer": "A",
+      "year": 2023,
+      "difficulty": "easy",
+      "explanation": "When multiplying powers with the same base, add exponents: 2³ × 2⁴ = 2^(3+4) = 2⁷"
+    },
+    {
+      "id": 7,
+      "topic": "Geometry",
+      "subtopic": "Mensuration",
+      "question": "A cuboid has dimensions 4 cm × 3 cm × 5 cm. What is its volume?",
+      "options": { "A": "12 cm³", "B": "20 cm³", "C": "60 cm³", "D": "94 cm³" },
+      "correctAnswer": "C",
+      "year": 2022,
+      "difficulty": "easy",
+      "explanation": "V = l × b × h = 4 × 3 × 5 = 60 cm³"
+    },
+    {
+      "id": 8,
+      "topic": "Algebra",
+      "subtopic": "Simultaneous Equations",
+      "question": "If 2x + y = 7 and x - y = 2, find x.",
+      "options": { "A": "1", "B": "2", "C": "3", "D": "5" },
+      "correctAnswer": "C",
+      "year": 2021,
+      "difficulty": "medium",
+      "explanation": "Adding: 3x = 9 → x = 3"
+    },
+    {
+      "id": 9,
+      "topic": "Trigonometry",
+      "subtopic": "Angles",
+      "question": "Find the value of tan 45°.",
+      "options": { "A": "0", "B": "1/√2", "C": "1", "D": "√3" },
+      "correctAnswer": "C",
+      "year": 2021,
+      "difficulty": "easy",
+      "explanation": "tan 45° = 1 (standard trigonometric value)"
+    },
+    {
+      "id": 10,
+      "topic": "Statistics",
+      "subtopic": "Probability",
+      "question": "A bag contains 3 red and 7 blue balls. What is the probability of picking a red ball?",
+      "options": { "A": "3/7", "B": "7/10", "C": "3/10", "D": "7/3" },
+      "correctAnswer": "C",
+      "year": 2023,
+      "difficulty": "easy",
+      "explanation": "P(red) = 3/(3+7) = 3/10"
+    }
+  ],
+  "essay": [
+    {
+      "id": 101,
+      "topic": "Algebra",
+      "subtopic": "Quadratic Equations",
+      "question": "Using the quadratic formula, solve: 2x² - 7x + 3 = 0, showing all workings.",
+      "modelAnswer": "Quadratic formula: x = [-b ± √(b²-4ac)] / 2a\nHere a=2, b=-7, c=3\nDiscriminant = 49 - 24 = 25\n√25 = 5\nx = (7 ± 5) / 4\nx = 12/4 = 3 or x = 2/4 = 0.5",
+      "year": 2023,
+      "type": "essay"
+    },
+    {
+      "id": 102,
+      "topic": "Geometry",
+      "subtopic": "Circles",
+      "question": "Prove that the angle subtended by a chord at the centre is twice the angle subtended at the circumference.",
+      "modelAnswer": "Let O be the centre, A and B be the endpoints of the chord, and C a point on the major arc.\nLet ∠AOB = 2α and ∠ACB = α.\nJoin OC. Let ∠ACO = x and ∠BCO = y → ∠ACB = x + y.\nTriangle AOC is isosceles (OA = OC = r) → ∠OAC = x → ∠AOC = 180 - 2x (exterior angle = 2x).\nSimilarly for BOC: exterior angle = 2y.\n∠AOB = 2x + 2y = 2(x + y) = 2∠ACB. ∎",
+      "year": 2022,
+      "type": "essay"
+    }
+  ]
+}

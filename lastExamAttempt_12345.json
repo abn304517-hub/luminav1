@@ -1,0 +1,27 @@
+{
+  "studentId": "12345",
+  "questions": [
+    {"id": 1,"subject":"Physics","topic":"Mechanics","subtopic":"Force and Units","difficulty":"easy"},
+    {"id": 2,"subject":"Physics","topic":"Motion","subtopic":"Speed and Velocity","difficulty":"easy"},
+    {"id": 3,"subject":"Physics","topic":"Energy","subtopic":"Potential Energy","difficulty":"easy"},
+    {"id": 4,"subject":"Physics","topic":"Electricity","subtopic":"Electric Current","difficulty":"easy"},
+    {"id": 5,"subject":"Physics","topic":"Heat","subtopic":"Heat Transfer","difficulty":"easy"},
+    {"id": 6,"subject":"English","topic":"Grammar","subtopic":"Prepositions","difficulty":"easy"},
+    {"id": 7,"subject":"English","topic":"Vocabulary","subtopic":"Synonyms","difficulty":"easy"},
+    {"id": 8,"subject":"English","topic":"Comprehension","subtopic":"Punctuation","difficulty":"easy"},
+    {"id": 9,"subject":"English","topic":"Parts of Speech","subtopic":"Adjectives","difficulty":"easy"},
+    {"id": 10,"subject":"English","topic":"Vocabulary","subtopic":"Antonyms","difficulty":"easy"},
+    {"id": 11,"subject":"Chemistry","topic":"Atomic Structure","subtopic":"Atoms","difficulty":"easy"},
+    {"id": 12,"subject":"Chemistry","topic":"Periodic Table","subtopic":"Noble Gases","difficulty":"easy"},
+    {"id": 13,"subject":"Chemistry","topic":"Chemical Reactions","subtopic":"Rusting","difficulty":"easy"},
+    {"id": 14,"subject":"Chemistry","topic":"States of Matter","subtopic":"Liquids","difficulty":"easy"},
+    {"id": 15,"subject":"Chemistry","topic":"Acids and Bases","subtopic":"pH Scale","difficulty":"easy"},
+    {"id": 16,"subject":"Mathematics","topic":"Algebra","subtopic":"Linear Equations","difficulty":"easy"},
+    {"id": 17,"subject":"Mathematics","topic":"Arithmetic","subtopic":"Percentages","difficulty":"easy"},
+    {"id": 18,"subject":"Mathematics","topic":"Geometry","subtopic":"Triangles","difficulty":"easy"},
+    {"id": 19,"subject":"Mathematics","topic":"Indices","subtopic":"Powers","difficulty":"easy"},
+    {"id": 20,"subject":"Mathematics","topic":"Statistics","subtopic":"Mean","difficulty":"easy"}
+  ],
+  "answers": ["B","A","B","B","B","A","B","B","B","C","B","B","A","B","C","C","C","B","C","B"],
+  "timeTaken": [12,15,20,10,14,8,9,10,11,12,13,9,14,12,11,10,9,8,10,12]
+}
